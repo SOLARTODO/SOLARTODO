@@ -23,7 +23,7 @@ Management-system certificates: [ISO 9001](https://solartodo.com/certifications/
 
 | Tool | GitHub | Web app |
 | --- | --- | --- |
-| Street Lighting Calculator: lighting class, average illuminance (lux), pole spacing, high-mast layout, courtyard and pathway spacing, dimming-profile luminaire energy estimate (kWh and % saving, luminaires only), uniformity quick check (Uo, Emin/Emax from a point grid), links to SOLARTODO guides and products | [SOLARTODO/street-lighting-calculator](https://github.com/SOLARTODO/street-lighting-calculator) | [Hugging Face Space](https://huggingface.co/spaces/SOLARTODO/street-lighting-calculator) |
+| Street Lighting Calculator: lighting class, average illuminance (lux), pole spacing, high-mast layout, courtyard and pathway spacing, dimming-profile luminaire energy estimate (kWh and % saving, luminaires only), uniformity quick check (Uo, Emin/Emax from a point grid), dusk-to-dawn night hours by latitude and month, links to SOLARTODO guides and products | [SOLARTODO/street-lighting-calculator](https://github.com/SOLARTODO/street-lighting-calculator) | [Hugging Face Space](https://huggingface.co/spaces/SOLARTODO/street-lighting-calculator) |
 | SKYHUB Air-Ground Planner: node count, spacing, coverage and sortie / battery-swap scheduling for the integrated SKYHUB system | [SOLARTODO/skyhub-planner](https://github.com/SOLARTODO/skyhub-planner) | [Hugging Face Space](https://huggingface.co/spaces/SOLARTODO/skyhub-planner) |
 
 The tools are free (MIT). Their results are preliminary selection references only; construction must follow project-issued construction drawings.
